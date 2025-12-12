@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EcoTrack - Carbon Footprint</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <h1>EcoTrack</h1>
+    <p class="subtitle">Track your daily carbon footprint</p>
+  </header>
+
+  <main class="layout">
+    <!-- Input form -->
+    <section class="card">
+      <h2>Daily activities</h2>
+
+      <div class="field-group">
+        <label for="kmCar">Transport by car (km)</label>
+        <input type="number" id="kmCar" min="0" placeholder="e.g., 15">
+      </div>
+
+      <div class="field-group">
+        <label for="kmBus">Public transport (km)</label>
+        <input type="number" id="kmBus" min="0" placeholder="e.g., 8">
+      </div>
+
+      <div class="field-group">
+        <label for="kwhElectricity">Electricity use (kWh)</label>
+        <input type="number" id="kwhElectricity" min="0" placeholder="e.g., 6">
+      </div>
+
+      <div class="field-group">
+        <label for="meatMeals">Number of meat-based meals</label>
+        <input type="number" id="meatMeals" min="0" placeholder="e.g., 2">
+      </div>
+
+      <button id="calcBtn" class="primary-btn">Calculate footprint</button>
+      <button id="resetBtn" class="secondary-btn">Reset</button>
+    </section>
+
+    <!-- Results -->
+    <section class="card">
+      <h2>Results</h2>
+      <p id="totalFootprint" class="total-value">Total: 0 kg CO₂e / day</p>
+
+      <ul id="breakdownList" class="breakdown-list">
+        <!-- Filled by JS -->
+      </ul>
+
+      <h3>Emissions by category</h3>
+      <div class="bar-chart" id="chart">
+        <!-- Simple bars created with CSS + JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Values are rough estimates for learning/demo only.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

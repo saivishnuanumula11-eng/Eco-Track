@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.top-bar {
+  background: #16a34a;
+  color: #ecfdf5;
+  padding: 0.9rem 1.4rem;
+}
+
+.top-bar h1 {
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.layout {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  flex: 1 1 280px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.7rem;
+}
+
+.field-group {
+  margin-bottom: 0.6rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.field-group label {
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+}
+
+.field-group input {
+  padding: 0.4rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 0.9rem;
+}
+
+.primary-btn,
+.secondary-btn {
+  margin-top: 0.4rem;
+  margin-right: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background: #16a34a;
+  color: #ecfdf5;
+}
+
+.primary-btn:hover {
+  background: #15803d;
+}
+
+.secondary-btn {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.secondary-btn:hover {
+  background: #d1d5db;
+}
+
+.total-value {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.breakdown-list {
+  list-style: none;
+  margin-bottom: 0.6rem;
+}
+
+.breakdown-list li {
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+}
+
+/* Simple horizontal bar chart */
+.bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-top: 0.3rem;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.bar-label {
+  width: 80px;
+  font-size: 0.8rem;
+}
+
+.bar {
+  flex: 1;
+  height: 12px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: inherit;
+  transition: width 0.4s ease;
+}
+
+.bar-fill.transport {
+  background: #22c55e;
+}
+
+.bar-fill.electricity {
+  background: #0ea5e9;
+}
+
+.bar-fill.food {
+  background: #f97316;
+}
+
+.bar-value {
+  width: 70px;
+  text-align: right;
+  font-size: 0.8rem;
+}
+
+.footer {
+  padding: 0.6rem 1rem;
+  background: #ecfdf5;
+  font-size: 0.8rem;
+  text-align: right;
+}
